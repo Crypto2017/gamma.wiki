@@ -2,15 +2,15 @@
 Welcome to the gamma wiki!
 
 ## Content
-*gamma
-**Gamma
+* gamma
+** Gamma
 
-**gui
-**layout
-***Grid
-***Relative
-**abst
-**meta
+** gui
+** layout
+*** Grid
+*** Relative
+** abst
+** meta
 
 
 
