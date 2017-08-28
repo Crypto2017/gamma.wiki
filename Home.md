@@ -11,8 +11,8 @@ Welcome to the gamma wiki!
         * Relative
     * abst
     * meta
-        - Queue
-        - QueueError
+        * Queue
+        * QueueError
 
 
 
