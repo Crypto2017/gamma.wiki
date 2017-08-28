@@ -3,14 +3,14 @@ Welcome to the gamma wiki!
 
 ## Content
 * gamma
-** Gamma
+* * Gamma
 
-** gui
-** layout
-*** Grid
-*** Relative
-** abst
-** meta
+* * gui
+* * layout
+* * * Grid
+* * * Relative
+* * abst
+* * meta
 
 
 
