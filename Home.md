@@ -1,18 +1,7 @@
-# Gamma
+![logo](https://github.com/Crypto2017/gamma/gamma.png)
 Welcome to the gamma wiki!
 
-## Content
-* gamma
-    * Gamma
-
-    * gui
-    * layout
-        * Grid
-        * Relative
-    * abst
-    * meta
-        * Queue
-        * QueueError
++[Quickstart](https://github.com/Crypto2017/gamma/wiki/Quickstart)
 
 
 
