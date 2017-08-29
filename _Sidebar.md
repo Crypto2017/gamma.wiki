@@ -14,11 +14,11 @@
     </details>
     <details><summary><a> gamma.game </a></summary>
     </details>
-<a> gamma.gui </a>
-<a> gamma.evt </a>
-<a> gamma.db </a>
-<a> gamma.abst </a>
-<a> gamma.net </a>
-<a> gamma.meta </a>
+    <details><summary><a> gamma.gui </a></summary></details>
+    <details><summary><a> gamma.evt </a></summary></details>
+    <details><summary><a> gamma.db </a></summary></details>
+    <details><summary><a> gamma.abst </a></summary></details>
+    <details><summary><a> gamma.net </a></summary></details>
+    <details><summary><a> gamma.meta </a></summary></details>
 </ul>
 </details>
