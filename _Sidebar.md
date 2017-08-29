@@ -9,11 +9,12 @@
 </details>
 <details>
 <summary> <a href=https://github.com/Crypto2017/gamma/wiki/Manual>Manual</a> </summary>
-+ gamma
-+ gamma.gui
-+ gamma.evt
-+ gamma.db
-+ gamma.abst
-+ gamma.net
-
+<ul>
+<li><a> gamma </a>
+<li><a> gamma.gui </a>
+<li><a> gamma.evt </a>
+<li><a> gamma.db </a>
+<li><a> gamma.abst </a>
+<a> gamma.net </a>
+</ul>
 </details>
