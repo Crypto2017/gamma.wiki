@@ -9,7 +9,7 @@
 </details>
 <details>
 <summary> <a href=https://github.com/Crypto2017/gamma/wiki/Manual>Manual</a> </summary>
-<ul>
+<ul style="list-style-type:none;">
 <li>
     <details><summary> <a> gamma </a> </summary>
     </details>
