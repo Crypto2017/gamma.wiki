@@ -1,9 +1,9 @@
 <details>
-<summary> [Gamma](https://github.com/Crypto2017/gamma/wiki/Home) </summary>
+<summary> <a href=https://github.com/Crypto2017/gamma/wiki/Home>Gamma</a> </summary>
 </details>
 <details>
-<summary> [Quickstart](https://github.com/Crypto2017/gamma/wiki/Quickstart) </summary>
+<summary> <a href=https://github.com/Crypto2017/gamma/wiki/Quickstart>Quickstart</a> </summary>
 </details>
 <details>
-<summary> [Tutorial](https://github.com/Crypto2017/gamma/wiki/Tutorial) </summary>
+<summary> <a href=https://github.com/Crypto2017/gamma/wiki/Tutorial>Tutorial</a> </summary>
 </details>
