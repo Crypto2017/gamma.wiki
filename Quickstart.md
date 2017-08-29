@@ -21,6 +21,74 @@ app.loop()
 #    app.update()
 #    app.render()
 ```
+Pong-Game
+```python
+from gamma import Gamma
+from gamma.game import Sprite
+from gamma.gui import GridLayout, Label, Canvas
+from gamma.evt import Signal,WASD,Arrows
+
+app=Gamma()
+app.setTitle("Pong")
+
+ball=Sprite(x=0,y=0,w=50,h=100,tag="ball")
+cv=Canvas(app.width,app.height)
+cv.addSprite(Sprite(x=0,y=0,w=50,h=100,tag="left"),
+             Sprite(app.width-50,0,50,100,tag="right"),
+             ball)
+
+right_score=Signal(0)
+left_score=Signal(0)
+
+right_ctrl=WASD(app)
+left_ctrl=Arrows(app)
+
+right_label=Label(signal=right_score)
+left_label=Label(signal=left_score)
+
+grid=GridLayout(app)
+grid.add(cv, 0 , 0, 1, 2) #row,column,rowspan,columnspan
+grid.add( (right_label, 0, 0) , (left_label, 0, 1))
+
+@right_ctrl.up
+def rup():
+    cv["right"].up()
+
+@right_ctrl.down
+def rdown():
+    cv["right"].down()
+
+@left_ctrl.up
+def lup():
+    cv["left"].up()
+
+@left_ctrl.down
+def ldown():
+    cv["left"].down()
+
+@app.update
+def borders():
+    borders=ball.touchBorders(cv)
+    if cv.TOP or cv.BOT: ball.reverseY()
+    if cv.RIGHT:
+        left_score.set(left_score.getValue()+1)
+        ball.reverseX()
+    elif cv.LEFT: 
+        right_score.set(right_score.getValue()+1)
+        ball.reverseX()
+
+@ball.collide
+def collide(obj):
+    ball.reverseX()
+    ball.velo(0,obj.y_velo)
+
+@app.start
+def load():
+    ball.velo(20,0)
+
+app.loop()
+
+```
 
 
     
