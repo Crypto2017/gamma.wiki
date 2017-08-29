@@ -33,7 +33,7 @@ app.setTitle("Pong")
 
 ball=Sprite(x=0,y=0,w=50,h=100,tag="ball")
 cv=Canvas(app.width,app.height)
-cv.addSprite(Sprite(x=0,y=0,w=50,h=100,tag="left"),
+cv.addSprite(Sprite(0,0,50,100,tag="left"),
              Sprite(app.width-50,0,50,100,tag="right"),
              ball)
 
