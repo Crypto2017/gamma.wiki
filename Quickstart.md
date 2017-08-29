@@ -1,5 +1,6 @@
 # Quickstart
 
+    ```python
     from gamma import Gamma
 
     app = Gamma()
@@ -16,6 +17,7 @@
     #while app.running:
     #    app.update()
     #    app.render()
+    ```
 
 
     
