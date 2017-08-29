@@ -71,10 +71,10 @@ def borders():
     borders=ball.touchBorders(cv)
     if cv.TOP or cv.BOT: ball.reverseY()
     if cv.RIGHT:
-        left_score.set(left_score.getValue()+1)
+        left_score.set(left_score.get()+1)
         ball.reverseX()
     elif cv.LEFT: 
-        right_score.set(right_score.getValue()+1)
+        right_score.set(right_score.get()+1)
         ball.reverseX()
 
 @ball.collide
