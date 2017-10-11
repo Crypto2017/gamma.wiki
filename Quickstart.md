@@ -69,11 +69,11 @@ def ldown():
 @app.update
 def borders():
     borders=ball.touchBorders(cv)
-    if cv.TOP or cv.BOT: ball.reverseY()
-    if cv.RIGHT:
+    if borders["top"] or borders["bottom"]: ball.reverseY()
+    if borders["right"]:
         left_score.set(left_score.get()+1)
         ball.reverseX()
-    elif cv.LEFT: 
+    elif borders["left"]: 
         right_score.set(right_score.get()+1)
         ball.reverseX()
 
